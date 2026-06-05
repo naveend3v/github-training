@@ -1,0 +1,7 @@
+import {test, expect} from '@playwright/test'
+
+test('amazon search',async({page})=>{
+    await page.goto("https://www.flipkart.in/")
+    await page.waitForLoadState('networkidle');
+    await page.locator("input#nav-search-submit-button").click()
+})
